@@ -4,14 +4,22 @@ A distributed system designed to process background tasks asynchronously using m
 
 ## Architecture
 
-Client 
+Client
+
 &#8595;
+
 API
+
 &#8595;
+
 RabbitMQ 
+
 &#8595;
+
 Worker Services 
+
 &#8595;
+
 PostgreSQL
 
 ## Technologies
